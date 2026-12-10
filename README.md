@@ -98,7 +98,7 @@ The Tableau dashboards are built from the `airport_map` and `airport_type_severi
 
 - **Dashboard 1: Where, How Severe, and Which Birds:** [Tableau link](https://us-east-1.online.tableau.com/#/site/msbafall2026/views/BA777A08BirdStrikesDashboard1/Dashboard1?:iid=2)
 - **Dashboard 2: Bird Strike Risk Overview:** [Tableau link](https://us-east-1.online.tableau.com/#/site/msbafall2026/views/BA777A08BirdStrikesDashboard2/BirdStrikeRiskOverview?:iid=2)
-- **Interactive stakeholder briefing:** [bird-strike-five.vercel.app](https://bird-strike-five.vercel.app). It covers count vs. rate rankings, seasonal patterns, the COVID test, damage and cost checks, and the embedded dashboards.
+- **Interactive stakeholder briefing:** [bird-strike-briefing3.vercel.app](https://bird-strike-briefing3.vercel.app). It covers count vs. rate rankings, seasonal patterns, the COVID test, damage and cost checks, and the embedded dashboards.
 
 The Tableau links require access to the BU MSBA Fall 2026 Tableau site. To view the dashboards offline, open the `.twbx` files in Tableau Desktop or Tableau Reader.
 
