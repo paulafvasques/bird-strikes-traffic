@@ -1,0 +1,617 @@
+SPECIES,AIRPORT_GROUP,BIRD_STRIKES,GROUP_TOTAL,PCT_OF_GROUP_STRIKES,SHARE_RATIO,TOP_RATE_STRIKES,RANK_AT_TOP_RATE_AIRPORTS,IS_UNKNOWN_SPECIES,BIRD_SIZE
+Unknown bird - small,Other airports (100k+ ops),3610,29322,12.31,1.2,492,1,true,Small
+Unknown bird - small,Top-10 strike-rate airports,492,3336,14.75,1.2,492,1,true,Small
+Unknown bird,Other airports (100k+ ops),4880,29322,16.64,0.9,485,2,true,Not reported
+Unknown bird,Top-10 strike-rate airports,485,3336,14.54,0.9,485,2,true,Not reported
+Mourning dove,Other airports (100k+ ops),2045,29322,6.97,1.3,302,3,false,Small
+Mourning dove,Top-10 strike-rate airports,302,3336,9.05,1.3,302,3,false,Small
+Killdeer,Other airports (100k+ ops),1442,29322,4.92,1.7,273,4,false,Small
+Killdeer,Top-10 strike-rate airports,273,3336,8.18,1.7,273,4,false,Small
+Barn swallow,Other airports (100k+ ops),1548,29322,5.28,1.5,262,5,false,Small
+Barn swallow,Top-10 strike-rate airports,262,3336,7.85,1.5,262,5,false,Small
+Eastern meadowlark,Other airports (100k+ ops),633,29322,2.16,3.1,224,6,false,Small
+Eastern meadowlark,Top-10 strike-rate airports,224,3336,6.71,3.1,224,6,false,Small
+Unknown bird - medium,Other airports (100k+ ops),775,29322,2.64,2,175,7,true,Medium
+Unknown bird - medium,Top-10 strike-rate airports,175,3336,5.25,2,175,7,true,Medium
+European starling,Other airports (100k+ ops),550,29322,1.88,2.5,155,8,false,Small
+European starling,Top-10 strike-rate airports,155,3336,4.65,2.5,155,8,false,Small
+Red-tailed hawk,Other airports (100k+ ops),487,29322,1.66,1.6,91,9,false,Medium
+Red-tailed hawk,Top-10 strike-rate airports,91,3336,2.73,1.6,91,9,false,Medium
+American kestrel,Other airports (100k+ ops),1327,29322,4.53,0.5,79,10,false,Small
+American kestrel,Top-10 strike-rate airports,79,3336,2.37,0.5,79,10,false,Small
+Bank swallow,Other airports (100k+ ops),70,29322,0.24,7.9,63,11,false,Small
+Bank swallow,Top-10 strike-rate airports,63,3336,1.89,7.9,63,11,false,Small
+Common nighthawk,Other airports (100k+ ops),181,29322,0.62,2.7,55,12,false,Small
+Common nighthawk,Top-10 strike-rate airports,55,3336,1.65,2.7,55,12,false,Small
+Unknown bird - large,Other airports (100k+ ops),221,29322,0.75,1.7,43,13,true,Large
+Unknown bird - large,Top-10 strike-rate airports,43,3336,1.29,1.7,43,13,true,Large
+Horned lark,Other airports (100k+ ops),1281,29322,4.37,0.2,36,14,false,Small
+Horned lark,Top-10 strike-rate airports,36,3336,1.08,0.2,36,14,false,Small
+American robin,Other airports (100k+ ops),255,29322,0.87,1.1,33,15,false,Small
+American robin,Top-10 strike-rate airports,33,3336,0.99,1.1,33,15,false,Small
+Sparrows,Other airports (100k+ ops),256,29322,0.87,1.1,31,16,false,Small
+Sparrows,Top-10 strike-rate airports,31,3336,0.93,1.1,31,16,false,Small
+Short-eared owl,Other airports (100k+ ops),97,29322,0.33,2.7,30,17,false,Small
+Short-eared owl,Top-10 strike-rate airports,30,3336,0.9,2.7,30,17,false,Small
+Tree swallow,Other airports (100k+ ops),142,29322,0.48,1.4,23,18,false,Small
+Tree swallow,Top-10 strike-rate airports,23,3336,0.69,1.4,23,18,false,Small
+Chimney swift,Other airports (100k+ ops),257,29322,0.88,0.7,21,19,false,Small
+Chimney swift,Top-10 strike-rate airports,21,3336,0.63,0.7,21,19,false,Small
+Ring-billed gull,Other airports (100k+ ops),181,29322,0.62,1,20,20,false,Medium
+Ring-billed gull,Top-10 strike-rate airports,20,3336,0.6,1,20,20,false,Medium
+Cliff swallow,Other airports (100k+ ops),436,29322,1.49,0.4,19,21,false,Small
+Cliff swallow,Top-10 strike-rate airports,19,3336,0.57,0.4,19,21,false,Small
+Rock pigeon,Other airports (100k+ ops),405,29322,1.38,0.4,17,22,false,Small
+Red-winged blackbird,Other airports (100k+ ops),117,29322,0.4,1.3,17,22,false,Small
+Red-winged blackbird,Top-10 strike-rate airports,17,3336,0.51,1.3,17,22,false,Small
+Rock pigeon,Top-10 strike-rate airports,17,3336,0.51,0.4,17,22,false,Small
+Swallows,Other airports (100k+ ops),180,29322,0.61,0.6,13,24,false,Small
+Swallows,Top-10 strike-rate airports,13,3336,0.39,0.6,13,24,false,Small
+Savannah sparrow,Other airports (100k+ ops),280,29322,0.95,0.4,12,25,false,Small
+Common grackle,Other airports (100k+ ops),42,29322,0.14,2.5,12,25,false,Small
+Common grackle,Top-10 strike-rate airports,12,3336,0.36,2.5,12,25,false,Small
+Savannah sparrow,Top-10 strike-rate airports,12,3336,0.36,0.4,12,25,false,Small
+American barn owl,Other airports (100k+ ops),258,29322,0.88,0.4,11,27,false,Medium
+Purple martin,Other airports (100k+ ops),44,29322,0.15,2.2,11,27,false,Small
+American barn owl,Top-10 strike-rate airports,11,3336,0.33,0.4,11,27,false,Medium
+Purple martin,Top-10 strike-rate airports,11,3336,0.33,2.2,11,27,false,Small
+Song sparrow,Other airports (100k+ ops),50,29322,0.17,1.8,10,29,false,Small
+Common ground dove,Other airports (100k+ ops),9,29322,0.03,9.8,10,29,false,Small
+Common ground dove,Top-10 strike-rate airports,10,3336,0.3,9.8,10,29,false,Small
+Song sparrow,Top-10 strike-rate airports,10,3336,0.3,1.8,10,29,false,Small
+House sparrow,Other airports (100k+ ops),87,29322,0.3,0.9,9,31,false,Small
+Perching birds (y),Other airports (100k+ ops),121,29322,0.41,0.7,9,31,false,Small
+Perching birds (y),Top-10 strike-rate airports,9,3336,0.27,0.7,9,31,false,Small
+House sparrow,Top-10 strike-rate airports,9,3336,0.27,0.9,9,31,false,Small
+Black vulture,Other airports (100k+ ops),44,29322,0.15,1.6,8,33,false,Large
+Black vulture,Top-10 strike-rate airports,8,3336,0.24,1.6,8,33,false,Large
+Mallard,Other airports (100k+ ops),119,29322,0.41,0.5,7,34,false,Medium
+Turkey vulture,Other airports (100k+ ops),130,29322,0.44,0.5,7,34,false,Large
+Mallard,Top-10 strike-rate airports,7,3336,0.21,0.5,7,34,false,Medium
+Turkey vulture,Top-10 strike-rate airports,7,3336,0.21,0.5,7,34,false,Large
+Western meadowlark,Other airports (100k+ ops),448,29322,1.53,0.1,6,36,false,Small
+Ducks,Other airports (100k+ ops),28,29322,0.1,1.9,6,36,false,Medium
+Hawks,Other airports (100k+ ops),91,29322,0.31,0.6,6,36,false,Medium
+Great horned owl,Other airports (100k+ ops),49,29322,0.17,1.1,6,36,false,Large
+Swainson's thrush,Other airports (100k+ ops),66,29322,0.23,0.8,6,36,false,Small
+Wilson's snipe,Other airports (100k+ ops),35,29322,0.12,1.5,6,36,false,Small
+Yellow-rumped warbler,Other airports (100k+ ops),60,29322,0.2,0.9,6,36,false,Small
+Red-eyed vireo,Other airports (100k+ ops),29,29322,0.1,1.8,6,36,false,Small
+Yellow-rumped warbler,Top-10 strike-rate airports,6,3336,0.18,0.9,6,36,false,Small
+Wilson's snipe,Top-10 strike-rate airports,6,3336,0.18,1.5,6,36,false,Small
+Swainson's thrush,Top-10 strike-rate airports,6,3336,0.18,0.8,6,36,false,Small
+Ducks,Top-10 strike-rate airports,6,3336,0.18,1.9,6,36,false,Medium
+Great horned owl,Top-10 strike-rate airports,6,3336,0.18,1.1,6,36,false,Large
+Hawks,Top-10 strike-rate airports,6,3336,0.18,0.6,6,36,false,Medium
+Red-eyed vireo,Top-10 strike-rate airports,6,3336,0.18,1.8,6,36,false,Small
+Western meadowlark,Top-10 strike-rate airports,6,3336,0.18,0.1,6,36,false,Small
+Western kingbird,Other airports (100k+ ops),104,29322,0.35,0.4,5,44,false,Small
+Brown-headed cowbird,Other airports (100k+ ops),68,29322,0.23,0.6,5,44,false,Small
+Bald eagle,Other airports (100k+ ops),88,29322,0.3,0.5,5,44,false,Large
+Dark-eyed junco,Other airports (100k+ ops),36,29322,0.12,1.2,5,44,false,Small
+American coot,Other airports (100k+ ops),61,29322,0.21,0.7,5,44,false,Medium
+Herring gull,Other airports (100k+ ops),189,29322,0.64,0.2,5,44,false,Medium
+White-throated sparrow,Other airports (100k+ ops),46,29322,0.16,1,5,44,false,Small
+American golden-plover,Other airports (100k+ ops),52,29322,0.18,0.8,5,44,false,Small
+Gray catbird,Other airports (100k+ ops),46,29322,0.16,1,5,44,false,Small
+Gray catbird,Top-10 strike-rate airports,5,3336,0.15,1,5,44,false,Small
+American golden-plover,Top-10 strike-rate airports,5,3336,0.15,0.8,5,44,false,Small
+White-throated sparrow,Top-10 strike-rate airports,5,3336,0.15,1,5,44,false,Small
+Bald eagle,Top-10 strike-rate airports,5,3336,0.15,0.5,5,44,false,Large
+Herring gull,Top-10 strike-rate airports,5,3336,0.15,0.2,5,44,false,Medium
+Brown-headed cowbird,Top-10 strike-rate airports,5,3336,0.15,0.6,5,44,false,Small
+American coot,Top-10 strike-rate airports,5,3336,0.15,0.7,5,44,false,Medium
+Dark-eyed junco,Top-10 strike-rate airports,5,3336,0.15,1.2,5,44,false,Small
+Western kingbird,Top-10 strike-rate airports,5,3336,0.15,0.4,5,44,false,Small
+Doves,Other airports (100k+ ops),134,29322,0.46,0.3,4,53,false,Small
+Canada goose,Other airports (100k+ ops),141,29322,0.48,0.2,4,53,false,Large
+Gulls,Other airports (100k+ ops),243,29322,0.83,0.1,4,53,false,Medium
+Great blue heron,Other airports (100k+ ops),67,29322,0.23,0.5,4,53,false,Large
+American goldfinch,Other airports (100k+ ops),22,29322,0.08,1.6,4,53,false,Small
+Eastern kingbird,Other airports (100k+ ops),15,29322,0.05,2.3,4,53,false,Small
+Sandhill crane,Other airports (100k+ ops),22,29322,0.08,1.6,4,53,false,Large
+Northern parula,Other airports (100k+ ops),10,29322,0.03,3.5,4,53,false,Small
+Yellow-throated warbler,Other airports (100k+ ops),5,29322,0.02,7,4,53,false,Small
+Meadowlarks,Other airports (100k+ ops),132,29322,0.45,0.3,4,53,false,Small
+Gulls,Top-10 strike-rate airports,4,3336,0.12,0.1,4,53,false,Medium
+Yellow-throated warbler,Top-10 strike-rate airports,4,3336,0.12,7,4,53,false,Small
+Northern parula,Top-10 strike-rate airports,4,3336,0.12,3.5,4,53,false,Small
+Eastern kingbird,Top-10 strike-rate airports,4,3336,0.12,2.3,4,53,false,Small
+Sandhill crane,Top-10 strike-rate airports,4,3336,0.12,1.6,4,53,false,Large
+Canada goose,Top-10 strike-rate airports,4,3336,0.12,0.2,4,53,false,Large
+Doves,Top-10 strike-rate airports,4,3336,0.12,0.3,4,53,false,Small
+American goldfinch,Top-10 strike-rate airports,4,3336,0.12,1.6,4,53,false,Small
+Great blue heron,Top-10 strike-rate airports,4,3336,0.12,0.5,4,53,false,Large
+Meadowlarks,Top-10 strike-rate airports,4,3336,0.12,0.3,4,53,false,Small
+Blackbirds,Other airports (100k+ ops),16,29322,0.05,1.6,3,63,false,Small
+Northern harrier,Other airports (100k+ ops),41,29322,0.14,0.6,3,63,false,Medium
+Hermit thrush,Other airports (100k+ ops),41,29322,0.14,0.6,3,63,false,Small
+Lincoln's sparrow,Other airports (100k+ ops),20,29322,0.07,1.3,3,63,false,Small
+Cooper's hawk,Other airports (100k+ ops),30,29322,0.1,0.9,3,63,false,Medium
+Snow goose/Ross's goose complex,Other airports (100k+ ops),11,29322,0.04,2.4,3,63,false,Large
+Common yellowthroat,Other airports (100k+ ops),25,29322,0.09,1.1,3,63,false,Small
+Western cattle egret,Other airports (100k+ ops),162,29322,0.55,0.2,3,63,false,Small
+Eastern bluebird,Other airports (100k+ ops),8,29322,0.03,3.3,3,63,false,Small
+Barred owl,Other airports (100k+ ops),7,29322,0.02,3.8,3,63,false,Medium
+Anhinga,Other airports (100k+ ops),12,29322,0.04,2.2,3,63,false,Medium
+Black-bellied whistling-duck,Other airports (100k+ ops),2,29322,0.01,13.2,3,63,false,Medium
+Common yellowthroat,Top-10 strike-rate airports,3,3336,0.09,1.1,3,63,false,Small
+Anhinga,Top-10 strike-rate airports,3,3336,0.09,2.2,3,63,false,Medium
+Western cattle egret,Top-10 strike-rate airports,3,3336,0.09,0.2,3,63,false,Small
+Black-bellied whistling-duck,Top-10 strike-rate airports,3,3336,0.09,13.2,3,63,false,Medium
+Barred owl,Top-10 strike-rate airports,3,3336,0.09,3.8,3,63,false,Medium
+Lincoln's sparrow,Top-10 strike-rate airports,3,3336,0.09,1.3,3,63,false,Small
+Blackbirds,Top-10 strike-rate airports,3,3336,0.09,1.6,3,63,false,Small
+Cooper's hawk,Top-10 strike-rate airports,3,3336,0.09,0.9,3,63,false,Medium
+Northern harrier,Top-10 strike-rate airports,3,3336,0.09,0.6,3,63,false,Medium
+Eastern bluebird,Top-10 strike-rate airports,3,3336,0.09,3.3,3,63,false,Small
+Hermit thrush,Top-10 strike-rate airports,3,3336,0.09,0.6,3,63,false,Small
+Snow goose/Ross's goose complex,Top-10 strike-rate airports,3,3336,0.09,2.4,3,63,false,Large
+Ring-necked duck,Other airports (100k+ ops),5,29322,0.02,3.5,2,75,false,Medium
+American tree sparrow,Other airports (100k+ ops),2,29322,0.01,8.8,2,75,false,Small
+Yellow warbler,Other airports (100k+ ops),13,29322,0.04,1.4,2,75,false,Small
+Ovenbird,Other airports (100k+ ops),20,29322,0.07,0.9,2,75,false,Small
+Peregrine falcon,Other airports (100k+ ops),94,29322,0.32,0.2,2,75,false,Medium
+American crow,Other airports (100k+ ops),67,29322,0.23,0.3,2,75,false,Medium
+Northern shoveler,Other airports (100k+ ops),24,29322,0.08,0.7,2,75,false,Medium
+Loggerhead shrike,Other airports (100k+ ops),18,29322,0.06,1,2,75,false,Small
+Snow goose,Other airports (100k+ ops),11,29322,0.04,1.6,2,75,false,Large
+Northern flicker,Other airports (100k+ ops),20,29322,0.07,0.9,2,75,false,Small
+Ruby-crowned kinglet,Other airports (100k+ ops),24,29322,0.08,0.7,2,75,false,Small
+Golden-crowned kinglet,Other airports (100k+ ops),7,29322,0.02,2.5,2,75,false,Small
+Snow bunting,Other airports (100k+ ops),41,29322,0.14,0.4,2,75,false,Small
+Green heron,Other airports (100k+ ops),9,29322,0.03,2,2,75,false,Small
+Yellow-billed cuckoo,Other airports (100k+ ops),20,29322,0.07,0.9,2,75,false,Small
+Snowy owl,Other airports (100k+ ops),39,29322,0.13,0.5,2,75,false,Large
+Blackpoll warbler,Other airports (100k+ ops),16,29322,0.05,1.1,2,75,false,Small
+Alder flycatcher,Other airports (100k+ ops),2,29322,0.01,8.8,2,75,false,Small
+Palm warbler,Other airports (100k+ ops),24,29322,0.08,0.7,2,75,false,Small
+Eastern wood-pewee,Other airports (100k+ ops),7,29322,0.02,2.5,2,75,false,Small
+Bonaparte's gull,Other airports (100k+ ops),10,29322,0.03,1.8,2,75,false,Small
+Rusty blackbird,Other airports (100k+ ops),3,29322,0.01,5.9,2,75,false,Small
+Sora,Other airports (100k+ ops),18,29322,0.06,1,2,75,false,Small
+Mottled duck,Other airports (100k+ ops),3,29322,0.01,5.9,2,75,false,Medium
+Least flycatcher,Other airports (100k+ ops),4,29322,0.01,4.4,2,75,false,Small
+"Raptors: Hawks, eagles, vultures, kites, osprey, falcons, caracaras",Other airports (100k+ ops),4,29322,0.01,4.4,2,75,false,Medium
+Ruby-crowned kinglet,Top-10 strike-rate airports,2,3336,0.06,0.7,2,75,false,Small
+Golden-crowned kinglet,Top-10 strike-rate airports,2,3336,0.06,2.5,2,75,false,Small
+Ovenbird,Top-10 strike-rate airports,2,3336,0.06,0.9,2,75,false,Small
+Bonaparte's gull,Top-10 strike-rate airports,2,3336,0.06,1.8,2,75,false,Small
+Mottled duck,Top-10 strike-rate airports,2,3336,0.06,5.9,2,75,false,Medium
+Northern shoveler,Top-10 strike-rate airports,2,3336,0.06,0.7,2,75,false,Medium
+Palm warbler,Top-10 strike-rate airports,2,3336,0.06,0.7,2,75,false,Small
+Blackpoll warbler,Top-10 strike-rate airports,2,3336,0.06,1.1,2,75,false,Small
+Green heron,Top-10 strike-rate airports,2,3336,0.06,2,2,75,false,Small
+Loggerhead shrike,Top-10 strike-rate airports,2,3336,0.06,1,2,75,false,Small
+Snow bunting,Top-10 strike-rate airports,2,3336,0.06,0.4,2,75,false,Small
+American tree sparrow,Top-10 strike-rate airports,2,3336,0.06,8.8,2,75,false,Small
+Snowy owl,Top-10 strike-rate airports,2,3336,0.06,0.5,2,75,false,Large
+American crow,Top-10 strike-rate airports,2,3336,0.06,0.3,2,75,false,Medium
+Rusty blackbird,Top-10 strike-rate airports,2,3336,0.06,5.9,2,75,false,Small
+Northern flicker,Top-10 strike-rate airports,2,3336,0.06,0.9,2,75,false,Small
+Ring-necked duck,Top-10 strike-rate airports,2,3336,0.06,3.5,2,75,false,Medium
+Yellow-billed cuckoo,Top-10 strike-rate airports,2,3336,0.06,0.9,2,75,false,Small
+Yellow warbler,Top-10 strike-rate airports,2,3336,0.06,1.4,2,75,false,Small
+"Raptors: Hawks, eagles, vultures, kites, osprey, falcons, caracaras",Top-10 strike-rate airports,2,3336,0.06,4.4,2,75,false,Medium
+Eastern wood-pewee,Top-10 strike-rate airports,2,3336,0.06,2.5,2,75,false,Small
+Sora,Top-10 strike-rate airports,2,3336,0.06,1,2,75,false,Small
+Alder flycatcher,Top-10 strike-rate airports,2,3336,0.06,8.8,2,75,false,Small
+Least flycatcher,Top-10 strike-rate airports,2,3336,0.06,4.4,2,75,false,Small
+Snow goose,Top-10 strike-rate airports,2,3336,0.06,1.6,2,75,false,Large
+Peregrine falcon,Top-10 strike-rate airports,2,3336,0.06,0.2,2,75,false,Medium
+House finch,Other airports (100k+ ops),36,29322,0.12,0.2,1,101,false,Small
+Northern pintail,Other airports (100k+ ops),40,29322,0.14,0.2,1,101,false,Medium
+Northern house wren,Other airports (100k+ ops),9,29322,0.03,1,1,101,false,Small
+Upland sandpiper,Other airports (100k+ ops),38,29322,0.13,0.2,1,101,false,Small
+Cedar waxwing,Other airports (100k+ ops),85,29322,0.29,0.1,1,101,false,Small
+Gadwall,Other airports (100k+ ops),18,29322,0.06,0.5,1,101,false,Medium
+Buff-breasted sandpiper,Other airports (100k+ ops),11,29322,0.04,0.8,1,101,false,Small
+Lapland longspur,Other airports (100k+ ops),19,29322,0.06,0.5,1,101,false,Small
+Chipping sparrow,Other airports (100k+ ops),28,29322,0.1,0.3,1,101,false,Small
+Lesser scaup,Other airports (100k+ ops),17,29322,0.06,0.5,1,101,false,Medium
+Wilson's warbler,Other airports (100k+ ops),18,29322,0.06,0.5,1,101,false,Small
+Franklin's gull,Other airports (100k+ ops),30,29322,0.1,0.3,1,101,false,Small
+Northern mockingbird,Other airports (100k+ ops),37,29322,0.13,0.2,1,101,false,Small
+Black-headed grosbeak,Other airports (100k+ ops),6,29322,0.02,1.5,1,101,false,Small
+Wrens,Other airports (100k+ ops),9,29322,0.03,1,1,101,false,Small
+Marsh wren,Other airports (100k+ ops),7,29322,0.02,1.3,1,101,false,Small
+Pine siskin,Other airports (100k+ ops),13,29322,0.04,0.7,1,101,false,Small
+Virginia rail,Other airports (100k+ ops),10,29322,0.03,0.9,1,101,false,Small
+American pipit,Other airports (100k+ ops),73,29322,0.25,0.1,1,101,false,Small
+Magnolia warbler,Other airports (100k+ ops),6,29322,0.02,1.5,1,101,false,Small
+Merlin,Other airports (100k+ ops),54,29322,0.18,0.2,1,101,false,Small
+Black-crowned night heron,Other airports (100k+ ops),15,29322,0.05,0.6,1,101,false,Medium
+Greater yellowlegs,Other airports (100k+ ops),6,29322,0.02,1.5,1,101,false,Small
+New World wood-warblers,Other airports (100k+ ops),11,29322,0.04,0.8,1,101,false,Small
+Western sandpiper,Other airports (100k+ ops),35,29322,0.12,0.3,1,101,false,Small
+Black-bellied plover,Other airports (100k+ ops),36,29322,0.12,0.2,1,101,false,Small
+Greater white-fronted goose,Other airports (100k+ ops),7,29322,0.02,1.3,1,101,false,Large
+"Ducks, geese, swans",Other airports (100k+ ops),1,29322,0,8.8,1,101,false,Large
+Wild turkey,Other airports (100k+ ops),12,29322,0.04,0.7,1,101,false,Large
+Wood duck,Other airports (100k+ ops),16,29322,0.05,0.5,1,101,false,Medium
+"Sandpipers, curlews, phalaropes, allies",Other airports (100k+ ops),26,29322,0.09,0.3,1,101,false,Small
+Sharp-shinned hawk,Other airports (100k+ ops),4,29322,0.01,2.2,1,101,false,Small
+Blue jay,Other airports (100k+ ops),6,29322,0.02,1.5,1,101,false,Small
+Yellow-bellied sapsucker,Other airports (100k+ ops),10,29322,0.03,0.9,1,101,false,Small
+American woodcock,Other airports (100k+ ops),29,29322,0.1,0.3,1,101,false,Small
+Pectoral sandpiper,Other airports (100k+ ops),10,29322,0.03,0.9,1,101,false,Small
+Glossy ibis,Other airports (100k+ ops),2,29322,0.01,4.4,1,101,false,Medium
+Bay-breasted warbler,Other airports (100k+ ops),7,29322,0.02,1.3,1,101,false,Small
+Black skimmer,Other airports (100k+ ops),4,29322,0.01,2.2,1,101,false,Small
+Yellow-bellied flycatcher,Other airports (100k+ ops),3,29322,0.01,2.9,1,101,false,Small
+Tennessee warbler,Other airports (100k+ ops),10,29322,0.03,0.9,1,101,false,Small
+Eastern phoebe,Other airports (100k+ ops),8,29322,0.03,1.1,1,101,false,Small
+Broad-winged hawk,Other airports (100k+ ops),9,29322,0.03,1,1,101,false,Medium
+Cuckoos,Other airports (100k+ ops),2,29322,0.01,4.4,1,101,false,Small
+Plovers,Other airports (100k+ ops),11,29322,0.04,0.8,1,101,false,Small
+Mississippi kite,Other airports (100k+ ops),7,29322,0.02,1.3,1,101,false,Small
+LeConte's sparrow,Other airports (100k+ ops),2,29322,0.01,4.4,1,101,false,Small
+Northern house wren,Top-10 strike-rate airports,1,3336,0.03,1,1,101,false,Small
+Blue jay,Top-10 strike-rate airports,1,3336,0.03,1.5,1,101,false,Small
+Eastern phoebe,Top-10 strike-rate airports,1,3336,0.03,1.1,1,101,false,Small
+Black skimmer,Top-10 strike-rate airports,1,3336,0.03,2.2,1,101,false,Small
+Bay-breasted warbler,Top-10 strike-rate airports,1,3336,0.03,1.3,1,101,false,Small
+Glossy ibis,Top-10 strike-rate airports,1,3336,0.03,4.4,1,101,false,Medium
+Northern mockingbird,Top-10 strike-rate airports,1,3336,0.03,0.2,1,101,false,Small
+Merlin,Top-10 strike-rate airports,1,3336,0.03,0.2,1,101,false,Small
+Western sandpiper,Top-10 strike-rate airports,1,3336,0.03,0.3,1,101,false,Small
+"Sandpipers, curlews, phalaropes, allies",Top-10 strike-rate airports,1,3336,0.03,0.3,1,101,false,Small
+Virginia rail,Top-10 strike-rate airports,1,3336,0.03,0.9,1,101,false,Small
+New World wood-warblers,Top-10 strike-rate airports,1,3336,0.03,0.8,1,101,false,Small
+Sharp-shinned hawk,Top-10 strike-rate airports,1,3336,0.03,2.2,1,101,false,Small
+Yellow-bellied sapsucker,Top-10 strike-rate airports,1,3336,0.03,0.9,1,101,false,Small
+Pine siskin,Top-10 strike-rate airports,1,3336,0.03,0.7,1,101,false,Small
+House finch,Top-10 strike-rate airports,1,3336,0.03,0.2,1,101,false,Small
+Black-bellied plover,Top-10 strike-rate airports,1,3336,0.03,0.2,1,101,false,Small
+Yellow-bellied flycatcher,Top-10 strike-rate airports,1,3336,0.03,2.9,1,101,false,Small
+American woodcock,Top-10 strike-rate airports,1,3336,0.03,0.3,1,101,false,Small
+Lesser scaup,Top-10 strike-rate airports,1,3336,0.03,0.5,1,101,false,Medium
+LeConte's sparrow,Top-10 strike-rate airports,1,3336,0.03,4.4,1,101,false,Small
+American pipit,Top-10 strike-rate airports,1,3336,0.03,0.1,1,101,false,Small
+Black-crowned night heron,Top-10 strike-rate airports,1,3336,0.03,0.6,1,101,false,Medium
+Magnolia warbler,Top-10 strike-rate airports,1,3336,0.03,1.5,1,101,false,Small
+Lapland longspur,Top-10 strike-rate airports,1,3336,0.03,0.5,1,101,false,Small
+Tennessee warbler,Top-10 strike-rate airports,1,3336,0.03,0.9,1,101,false,Small
+Broad-winged hawk,Top-10 strike-rate airports,1,3336,0.03,1,1,101,false,Medium
+Black-headed grosbeak,Top-10 strike-rate airports,1,3336,0.03,1.5,1,101,false,Small
+Northern pintail,Top-10 strike-rate airports,1,3336,0.03,0.2,1,101,false,Medium
+Plovers,Top-10 strike-rate airports,1,3336,0.03,0.8,1,101,false,Small
+Cuckoos,Top-10 strike-rate airports,1,3336,0.03,4.4,1,101,false,Small
+Mississippi kite,Top-10 strike-rate airports,1,3336,0.03,1.3,1,101,false,Small
+Wrens,Top-10 strike-rate airports,1,3336,0.03,1,1,101,false,Small
+White-eyed vireo,Top-10 strike-rate airports,1,3336,0.03,,1,101,false,Small
+Pectoral sandpiper,Top-10 strike-rate airports,1,3336,0.03,0.9,1,101,false,Small
+Upland sandpiper,Top-10 strike-rate airports,1,3336,0.03,0.2,1,101,false,Small
+Cedar waxwing,Top-10 strike-rate airports,1,3336,0.03,0.1,1,101,false,Small
+Wild turkey,Top-10 strike-rate airports,1,3336,0.03,0.7,1,101,false,Large
+Woodpeckers,Top-10 strike-rate airports,1,3336,0.03,,1,101,false,Small
+Marsh wren,Top-10 strike-rate airports,1,3336,0.03,1.3,1,101,false,Small
+Greater white-fronted goose,Top-10 strike-rate airports,1,3336,0.03,1.3,1,101,false,Large
+Chipping sparrow,Top-10 strike-rate airports,1,3336,0.03,0.3,1,101,false,Small
+"Ducks, geese, swans",Top-10 strike-rate airports,1,3336,0.03,8.8,1,101,false,Large
+Greater yellowlegs,Top-10 strike-rate airports,1,3336,0.03,1.5,1,101,false,Small
+Wilson's warbler,Top-10 strike-rate airports,1,3336,0.03,0.5,1,101,false,Small
+Gadwall,Top-10 strike-rate airports,1,3336,0.03,0.5,1,101,false,Medium
+Franklin's gull,Top-10 strike-rate airports,1,3336,0.03,0.3,1,101,false,Small
+Wood duck,Top-10 strike-rate airports,1,3336,0.03,0.5,1,101,false,Medium
+Buff-breasted sandpiper,Top-10 strike-rate airports,1,3336,0.03,0.8,1,101,false,Small
+Spotted towhee,Top-10 strike-rate airports,1,3336,0.03,,1,101,false,Small
+White-winged dove,Other airports (100k+ ops),19,29322,0.06,0,0,148,false,Small
+Vesper sparrow,Other airports (100k+ ops),23,29322,0.08,0,0,148,false,Small
+Ferruginous hawk,Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Large
+Burrowing owl,Other airports (100k+ ops),85,29322,0.29,0,0,148,false,Small
+Grackles,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+"Finches, euphonias",Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+Brewer's blackbird,Other airports (100k+ ops),12,29322,0.04,0,0,148,false,Small
+Clay-colored sparrow,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Cackling goose,Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Large
+Swainson's hawk,Other airports (100k+ ops),32,29322,0.11,0,0,148,false,Medium
+Hooded merganser,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Medium
+Scissor-tailed flycatcher,Other airports (100k+ ops),66,29322,0.23,0,0,148,false,Small
+Cassin's sparrow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+American wigeon,Other airports (100k+ ops),15,29322,0.05,0,0,148,false,Medium
+Lark sparrow,Other airports (100k+ ops),13,29322,0.04,0,0,148,false,Small
+Yellow-headed blackbird,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Mountain chickadee,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Rough-legged hawk,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Medium
+Least sandpiper,Other airports (100k+ ops),59,29322,0.2,0,0,148,false,Small
+Wilson's phalarope,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+Western grebe,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Medium
+Redhead,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Orange-crowned warbler,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+Grebes,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Golden eagle,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Large
+Say's phoebe,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Warbling vireo,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+Varied thrush,Other airports (100k+ ops),15,29322,0.05,0,0,148,false,Small
+Lark bunting,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+MacGillivray's warbler,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Small
+Scarlet tanager,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+Western wood-pewee,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Chestnut-collared longspur,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Red crossbill,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Willow flycatcher,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Eurasian collared dove,Other airports (100k+ ops),26,29322,0.09,0,0,148,false,Small
+Grasshopper sparrow,Other airports (100k+ ops),30,29322,0.1,0,0,148,false,Small
+White-crowned sparrow,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+Common merganser,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Large
+Western tanager,Other airports (100k+ ops),19,29322,0.06,0,0,148,false,Small
+Bullock's oriole,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Sanderling,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Mountain bluebird,Other airports (100k+ ops),29,29322,0.1,0,0,148,false,Small
+Horned grebe,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Prairie falcon,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Medium
+White-headed gull complex,Other airports (100k+ ops),58,29322,0.2,0,0,148,false,Medium
+Blue-winged teal,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+Geese,Other airports (100k+ ops),33,29322,0.11,0,0,148,false,Large
+Double-crested cormorant,Other airports (100k+ ops),37,29322,0.13,0,0,148,false,Large
+Rock wren,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Cactus wren,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Owls,Other airports (100k+ ops),25,29322,0.09,0,0,148,false,Medium
+Harris's hawk,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Great-tailed grackle,Other airports (100k+ ops),13,29322,0.04,0,0,148,false,Small
+Partridges,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Greater roadrunner,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Long-billed curlew,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Medium
+Black phoebe,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+White-throated swift,Other airports (100k+ ops),24,29322,0.08,0,0,148,false,Small
+Lesser yellowlegs,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Black-billed magpie,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Tyrant (New World) flycatchers,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Small
+California gull,Other airports (100k+ ops),37,29322,0.13,0,0,148,false,Medium
+Western bluebird,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Small
+Canada warbler,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Swans,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+American white pelican,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Large
+Eared grebe,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+White-/golden-crown sparrow complex,Other airports (100k+ ops),18,29322,0.06,0,0,148,false,Small
+Green-winged teal,Other airports (100k+ ops),23,29322,0.08,0,0,148,false,Small
+White-faced ibis,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Ruddy duck,Other airports (100k+ ops),17,29322,0.06,0,0,148,false,Medium
+Diving duck (Aythya),Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Medium
+Western/Clark's grebe complex,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Medium
+Canvasback,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Long-billed dowitcher,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Cinnamon teal,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Western flycatcher,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Small
+Tundra swan,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+American avocet,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Cassin's finch,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Brewer's sparrow,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Pied-billed grebe,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Medium
+Baird's sandpiper,Other airports (100k+ ops),24,29322,0.08,0,0,148,false,Small
+Neotropic cormorant,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Vaux's swift,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Small
+Green-tailed towhee,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Osprey,Other airports (100k+ ops),94,29322,0.32,0,0,148,false,Large
+Common gallinule,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Lesser nighthawk,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Small
+"Kites, eagles, hawks",Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Northern rough-winged swallow,Other airports (100k+ ops),27,29322,0.09,0,0,148,false,Small
+Lesser goldfinch,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Flammulated owl,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Hummingbirds,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Fox sparrow,Other airports (100k+ ops),16,29322,0.05,0,0,148,false,Small
+Gray partridge,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Solitary sandpiper,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Black-chinned hummingbird,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Common poorwill,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Townsend's solitaire,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Common raven,Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Medium
+Least tern,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Small
+Western gull,Other airports (100k+ ops),31,29322,0.11,0,0,148,false,Medium
+Herons,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Large
+Pigeons,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Swifts,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Egrets,Other airports (100k+ ops),17,29322,0.06,0,0,148,false,Medium
+Costa's hummingbird,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Ash-throated flycatcher,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Violet-green swallow,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Small
+Lilac-crowned parrot,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+"Falcons, kestrels, falconets",Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+California towhee,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Snowy egret,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+American bittern,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Medium
+Red-necked phalarope,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Blue-gray gnatcatcher,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Small
+Rufous hummingbird,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Townsend's warbler,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Semipalmated plover,Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Small
+Allen's hummingbird,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Acadian flycatcher,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Hammond's flycatcher,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Budgerigar,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Pacific loon,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Common myna,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Small
+Red-throated loon,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Medium
+Pelicans,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Large
+Black-throated sparrow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Rock ptarmigan,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Common loon,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Large
+Willet,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+"Herons, egrets, bitterns",Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Great egret,Other airports (100k+ ops),31,29322,0.11,0,0,148,false,Medium
+Sagebrush sparrow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+White-tailed kite,Other airports (100k+ ops),20,29322,0.07,0,0,148,false,Small
+Red-shouldered hawk,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Medium
+Dunlin,Other airports (100k+ ops),28,29322,0.1,0,0,148,false,Small
+Cassin's vireo,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Black-and-white warbler,Other airports (100k+ ops),17,29322,0.06,0,0,148,false,Small
+Ross's goose,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Common goldeneye,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+"Pigeons, doves",Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Purple finch,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Snowy plover,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Glaucous-winged gull,Other airports (100k+ ops),44,29322,0.15,0,0,148,false,Medium
+Bufflehead,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Medium
+Brown pelican,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Large
+Caspian tern,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Medium
+Whimbrel,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Surf scoter,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Clark's grebe,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Greater scaup,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Black-necked stilt,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Golden-crowned sparrow,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Band-tailed pigeon,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Glaucous gull,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Large
+Bewick's wren,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Anna's hummingbird,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Redpoll,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Brandt's cormorant,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Hermit warbler,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Chestnut-sided warbler,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Short-billed gull,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Spotted sandpiper,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Common tern,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Pacific golden-plover,Other airports (100k+ ops),242,29322,0.83,0,0,148,false,Small
+Yellow bittern,Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Small
+Black francolin,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Medium
+Siberian sand-plover ,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Willow ptarmigan,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Downy woodpecker,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Semipalmated sandpiper,Other airports (100k+ ops),31,29322,0.11,0,0,148,false,Small
+Great gray owl,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Eurasian wigeon,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+American goshawk,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Scaly-breasted munia,Other airports (100k+ ops),19,29322,0.06,0,0,148,false,Small
+Chestnut munia,Other airports (100k+ ops),12,29322,0.04,0,0,148,false,Small
+Ruddy turnstone,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Spotted dove,Other airports (100k+ ops),20,29322,0.07,0,0,148,false,Small
+Shorebirds,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Saffron finch,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Hawaiian goose,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Large
+Eurasian skylark,Other airports (100k+ ops),16,29322,0.05,0,0,148,false,Small
+Zebra dove,Other airports (100k+ ops),61,29322,0.21,0,0,148,false,Small
+Gray francolin,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Hawaiian petrel,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Great frigatebird,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Large
+Common waxbill,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+African silverbill,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Wedge-tailed shearwater,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Small
+Hawaiian duck,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Red-footed booby,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Long-tailed jaeger,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Laughing gull,Other airports (100k+ ops),159,29322,0.54,0,0,148,false,Small
+Zenaida dove,Other airports (100k+ ops),13,29322,0.04,0,0,148,false,Small
+Brown booby,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Gray kingbird,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+White-rumped sandpiper,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Yellow-crowned night heron,Other airports (100k+ ops),22,29322,0.08,0,0,148,false,Medium
+Scaly-naped pigeon,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Cave swallow,Other airports (100k+ ops),18,29322,0.06,0,0,148,false,Small
+African collared dove,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Antillean nighthawk,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Greater Antillean grackle,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Thrushes,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Small
+Swamp sparrow,Other airports (100k+ ops),20,29322,0.07,0,0,148,false,Small
+Mallard/American black duck complex,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Medium
+Common eider,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Great black-backed gull,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Large
+Yellow-breasted chat,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+American black duck,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Medium
+Northern hawk owl,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+American oystercatcher,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Medium
+Crows,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Medium
+Piping plover,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Mute swan,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Large
+Eastern screech-owl,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Veery,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Small
+Rose-breasted grosbeak,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+Blue-headed vireo,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Alder/willow flycatcher complex,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Baltimore oriole,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+American redstart,Other airports (100k+ ops),14,29322,0.05,0,0,148,false,Small
+Northern waterthrush,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Small
+Brant,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Medium
+Wood thrush,Other airports (100k+ ops),9,29322,0.03,0,0,148,false,Small
+Rails,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Northern saw-whet owl,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Long-tailed duck,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Black-throated green warbler,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Black-billed cuckoo,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Black-throated blue warbler,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Small
+Eastern whip-poor-will,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Blackburnian warbler,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Field sparrow,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+Black-throated gray warbler,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Gull-billed tern,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Lesser black-backed gull,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Ruby-throated hummingbird,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Brown thrasher,Other airports (100k+ ops),8,29322,0.03,0,0,148,false,Small
+Fish crow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Indigo bunting,Other airports (100k+ ops),11,29322,0.04,0,0,148,false,Small
+Tufted titmouse,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+New World vultures,Other airports (100k+ ops),27,29322,0.09,0,0,148,false,Large
+Winter wren,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Sedge wren,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Gray-cheeked thrush,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Clapper rail,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Blue grosbeak,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Least bittern,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Wood stork,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Prairie warbler,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Egyptian goose,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Nanday parakeet,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Boat-tailed grackle,Other airports (100k+ ops),24,29322,0.08,0,0,148,false,Small
+Red-masked parakeet,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Chuck-will's-widow,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Bobolink,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Short-billed dowitcher,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Muscovy duck,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+"Plovers, lapwings",Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Yellow rail,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+White ibis,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Medium
+Red-bellied woodpecker,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Cape May warbler,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Small
+Pine warbler,Other airports (100k+ ops),6,29322,0.02,0,0,148,false,Small
+Orchard oriole,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Eastern towhee,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Northern cardinal,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Cerulean warbler,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Ibises,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Philadelphia vireo,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Little blue heron,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Mallard/mottled duck complex,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Worm-eating warbler,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+King rail,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Wilson's plover,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Northern gannet,Other airports (100k+ ops),1,29322,0,0,0,148,false,Large
+Reddish egret,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Larks,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Carolina chickadee,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Swallow-tailed kite,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Marbled godwit,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Sandwich tern,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Hudsonian godwit,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Great crested flycatcher,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+White-tailed hawk,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Medium
+Northern bobwhite,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Summer tanager,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Nelson's sparrow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Hooded warbler,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Black tern,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+"Terns, noddies",Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Tricolored heron,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Nashville warbler,Other airports (100k+ ops),7,29322,0.02,0,0,148,false,Small
+Black-headed gull complex,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Song thrush,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Baird's sparrow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Belted kingfisher,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Stilt sandpiper,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Sharp-tailed grouse,Other airports (100k+ ops),1,29322,0,0,0,148,false,Medium
+Crested caracara,Other airports (100k+ ops),5,29322,0.02,0,0,148,false,Medium
+Common pauraque,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Nightjars,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Dickcissel,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Smith's longspur,Other airports (100k+ ops),2,29322,0.01,0,0,148,false,Small
+Lawrence's goldfinch,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Olive sparrow,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Great kiskadee,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Brown-crested flycatcher,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Red-crowned amazon,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Long-billed thrasher,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Blue-billed white tern   ,Other airports (100k+ ops),4,29322,0.01,0,0,148,false,Small
+Philippine collared dove,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
+Black noddy,Other airports (100k+ ops),10,29322,0.03,0,0,148,false,Small
+Noddies,Other airports (100k+ ops),3,29322,0.01,0,0,148,false,Small
+Gray-tailed tattler,Other airports (100k+ ops),1,29322,0,0,0,148,false,Small
